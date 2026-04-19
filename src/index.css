@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  
+  --color-legal-bg: #0F1115;
+  --color-legal-card: #171A21;
+  --color-legal-gold: #C5A059;
+  --color-legal-text: #E5E7EB;
+  --color-legal-muted: #9CA3AF;
+  --color-legal-border: #1F2937;
+}
+
+@layer base {
+  body {
+    @apply bg-legal-bg text-legal-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.grid-pattern {
+  background-image: radial-gradient(rgba(197, 160, 89, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.line-decor {
+  width: 40px;
+  height: 1px;
+  background: var(--color-legal-gold);
+  margin-bottom: 12px;
+}
+
+.gradient-overlay {
+  background: linear-gradient(to bottom, rgba(15, 17, 21, 0.9), rgba(15, 17, 21, 0.5));
+}
+
+
